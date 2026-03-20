@@ -1,0 +1,164 @@
+/* --- BASIC RESET & TYPOGRAPHY --- */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #eef2f5; /* Soft, cool background color */
+}
+
+h1, h2, h3, h4 {
+    color: #1a365d;
+}
+
+a {
+    color: #2b6cb0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- HEADER & NAV --- */
+header {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 4px solid #1a365d;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05); /* Subtle shadow under header */
+}
+
+/* Elegant frame around the profile picture */
+header img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid #1a365d; /* Navy blue frame */
+    padding: 4px; /* Creates a white ring inside the frame */
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* Shadow to make it pop */
+}
+
+.tagline {
+    font-size: 0.95rem;
+    color: #555;
+    max-width: 700px;
+    margin: 10px auto;
+    line-height: 1.5;
+}
+
+.contact-info {
+    margin: 15px 0;
+    font-size: 0.95rem;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+nav li {
+    display: inline;
+    margin: 0 10px;
+}
+
+nav a {
+    font-weight: bold;
+    font-size: 1.05rem;
+    padding: 8px 16px;
+    border-radius: 6px; /* Rounded navigation buttons */
+    transition: 0.3s;
+}
+
+nav a.active {
+    background-color: #1a365d;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover:not(.active) {
+    background-color: #eef2f5;
+    text-decoration: none;
+}
+
+/* --- MAIN CONTENT AREA --- */
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: #ffffff; /* Makes content look like a clean document */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Soft shadow around the whole resume */
+}
+
+/* Stylish horizontal rule for separation */
+hr {
+    border: none;
+    height: 1px;
+    background-color: #d1d5db;
+    margin: 35px 0;
+}
+
+/* --- TABLES --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #e5e7eb;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #f8fafc;
+    color: #1a365d;
+}
+
+/* --- EXPERIENCE & ACHIEVEMENTS --- */
+.item {
+    margin-bottom: 30px;
+}
+
+.item h3 {
+    margin-bottom: 5px;
+}
+
+.item-meta {
+    font-weight: bold;
+    color: #2b6cb0;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.item-date {
+    font-style: italic;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* --- PORTFOLIO --- */
+.portfolio-img {
+    width: 100%;
+    height: 350px; /* Forces all images/videos to be exactly this high */
+    object-fit: cover; /* Crops the image proportionally so it doesn't stretch or squash */
+    border-radius: 8px; /* Smooth rounded corners */
+    border: 1px solid #e5e7eb;
+    margin-top: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: block;
+}
